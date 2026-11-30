@@ -237,7 +237,10 @@ export default function ProfileForm() {
 
       <div className={s.row}>
         <div className={s.rowItem}>
-          <label className={s.label}>{dict.profileForm.selectYourCountry}</label>
+          <label className={s.label}>
+            {dict.profileForm.selectYourCountry}
+            <span style={{ color: 'red', marginLeft: '4px' }}>*</span>
+          </label>
           <select
             id="country"
             {...register('countryId', { required: dict.profileForm.countryRequired })}
@@ -259,7 +262,10 @@ export default function ProfileForm() {
         </div>
 
         <div className={s.rowItem}>
-          <label className={s.label}>{dict.profileForm.selectYourRegion}</label>
+          <label className={s.label}>
+            {dict.profileForm.selectYourRegion}
+            <span style={{ color: 'red', marginLeft: '4px' }}>*</span>
+          </label>
           <select
             id="region"
             {...register('regionId', { required: dict.profileForm.regionRequired })}
@@ -282,7 +288,10 @@ export default function ProfileForm() {
         </div>
 
         <div className={s.rowItem}>
-          <label className={s.label}>{dict.profileForm.selectYourCity}</label>
+          <label className={s.label}>
+            {dict.profileForm.selectYourCity}
+            <span style={{ color: 'red', marginLeft: '4px' }}>*</span>
+          </label>
           <select
             id="city"
             {...register('cityId', { required: dict.profileForm.cityRequired })}
